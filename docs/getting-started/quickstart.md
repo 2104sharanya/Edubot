@@ -1,79 +1,111 @@
-# Quick Start Guide
+﻿# Quick Start Guide
 
-This guide will help you get started with Ollama PDF RAG quickly.
+This guide includes recommended setup, environment configuration, running instructions, a separate RAG pipeline flow section, and core module reference for the Ollama PDF RAG chatbot.
 
-## Prerequisites
+## 🧪 Create Virtual Environment (Recommended)
 
-Ensure you have:
-- Completed the [installation](installation.md)
-- Started the Ollama service
-- Pulled the required models:
-  ```bash
-  ollama pull llama3.2
-  ollama pull nomic-embed-text
-  ```
+```bash
+python -m venv venv
+```
 
-## Starting the Application
+## Activate the Virtual Environment
 
-1. Activate your virtual environment:
-   ```bash
-   source venv/bin/activate  # On Windows: .\venv\Scripts\activate
-   ```
+### Windows (PowerShell)
 
-2. Start the application:
-   ```bash
-   python run.py
-   ```
+```powershell
+.\venv\Scripts\Activate.ps1
+```
 
-3. Open your browser to `http://localhost:8501`
+### Windows (CMD)
 
-## Basic Usage
+```cmd
+venv\Scripts\activate
+```
 
-### 1. Upload a PDF
+### Mac/Linux
 
-- Use the file uploader in the sidebar
-- Or try the sample PDF provided
+```bash
+source venv/bin/activate
+```
 
-### 2. Select a Model
+## 📦 Install Dependencies
 
-- Choose from your locally available Ollama models
-- Default is `llama3.2`
+```bash
+pip install -r requirements.txt
+```
 
-### 3. Ask Questions
+## 🔐 Environment Variables
 
-- Type your question in the chat input
-- Press Enter or click Send
-- Wait for the response
+Create a `.env` file in the root directory with the following values:
 
-### 4. Adjust Display
+```env
+GOOGLE_API_KEY=your_gemini_api_key
+MONGODB_URI=your_mongodb_connection_string
+```
 
-- Use the zoom slider to adjust PDF visibility
-- PDF pages are displayed on the right
+## ▶️ Running the Chatbot
 
-### 5. Clean Up
+```bash
+streamlit run src/app/main.py
+```
 
-- Use "Delete Collection" when switching documents
-- This ensures clean context for new documents
+## 💡 Example (Windows PowerShell)
 
-## Example Usage
+```powershell
+cd your_project_folder
+.\venv\Scripts\Activate.ps1
+streamlit run src/app/main.py
+```
 
-Here's a simple example workflow:
+## 💡 Usage
 
-1. Upload a PDF about machine learning
-2. Ask questions like:
-   - "What are the main topics covered in this document?"
-   - "Can you explain the concept of X mentioned on page Y?"
-   - "Summarize the key findings"
+1. Start the application
+2. Upload documents
+3. Ask questions in chat
+4. (Optional) Use voice input
+5. Get accurate, context-aware answers
 
-## Tips
+## 🔄 RAG Pipeline Flow
 
-- Start with broad questions to understand document content
-- Be specific when asking about particular sections
-- Use follow-up questions for clarification
-- Clear the context when switching documents
+1. Document upload and text extraction
+2. Text chunking and embeddings generation
+3. Vector search for relevant chunks
+4. Context assembly and prompt creation
+5. Answer generation and refinement
+
+## 🧰 Core Modules
+
+- `src/core/document.py`
+  - Handles file parsing
+  - Supports PDF, DOCX, TXT
+
+- `src/core/embeddings.py`
+  - Generates vector embeddings
+  - Uses Sentence Transformers
+
+- `src/core/llm.py`
+  - Manages LLM interaction
+  - Supports Gemini & HuggingFace
+
+- `src/core/rag.py`
+  - Core pipeline orchestration
+  - Retrieval, context building, answer generation, validation loop
+
+- `src/core/audio.py`
+  - Speech-to-Text (Whisper)
+  - Text-to-Speech (Google TTS)
+
+## 🛠️ Configuration
+
+Parameter | Description
+--- | ---
+`MAX_PDFS` | Max number of uploaded files
+`chunk_size` | Text chunk size
+`top_k` | Number of retrieved chunks
+`model_name` | LLM selection
 
 ## Next Steps
 
 - Read the [PDF Processing Guide](../user-guide/pdf-processing.md) for advanced usage
 - Learn about the [RAG Pipeline](../user-guide/rag-pipeline.md)
-- Explore the [Chat Interface](../user-guide/chat-interface.md) 
+- Explore the [Chat Interface](../user-guide/chat-interface.md)

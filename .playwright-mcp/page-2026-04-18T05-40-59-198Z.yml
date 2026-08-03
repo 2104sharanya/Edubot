@@ -1,0 +1,755 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "geeksforgeeks" [ref=e15] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/
+          - img "geeksforgeeks" [ref=e17]
+        - img "search icon" [ref=e20] [cursor=pointer]
+      - list [ref=e24]:
+        - listitem [ref=e25] [cursor=pointer]:
+          - button "Sign In" [ref=e27]
+        - listitem [ref=e28] [cursor=pointer]:
+          - generic [ref=e30]: Basics of DBMS
+        - listitem [ref=e32] [cursor=pointer]:
+          - generic [ref=e34]: ER & Relational Model
+        - listitem [ref=e36] [cursor=pointer]:
+          - generic [ref=e38]: Relational Algebra
+        - listitem [ref=e40] [cursor=pointer]:
+          - generic [ref=e42]: Functional Dependencies & Normalisation
+        - listitem [ref=e44] [cursor=pointer]:
+          - generic [ref=e46]: Transactions & Concurrency Control
+        - listitem [ref=e48] [cursor=pointer]:
+          - generic [ref=e50]: Advanced DBMS
+        - listitem [ref=e52] [cursor=pointer]:
+          - generic [ref=e54]: Practice Questions
+        - listitem [ref=e56]:
+          - link "GATE Preparation Course" [ref=e57] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - link "GATE Preparation" [ref=e59]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - generic [ref=e60]: Course
+        - listitem [ref=e61] [cursor=pointer]:
+          - button "Toggle GFG Theme" [ref=e63]
+    - list [ref=e73]:
+      - listitem [ref=e74]:
+        - link "DBMS Tutorial" [ref=e75] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/dbms/
+      - listitem [ref=e76]:
+        - link "Interview Questions" [ref=e77] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions/
+      - listitem [ref=e78]:
+        - link "Quizzes" [ref=e79] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/quizzes/50-dbms-mcqs-with-answers/
+      - listitem [ref=e80]:
+        - link "Acid Properties" [ref=e81] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/acid-properties-in-dbms/
+      - listitem [ref=e82]:
+        - link "ER Model" [ref=e83] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/introduction-of-er-model/
+      - listitem [ref=e84]:
+        - link "Data Warehousing" [ref=e85] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/data-warehousing/
+      - listitem [ref=e86]:
+        - link "Notes" [ref=e87] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/
+      - listitem [ref=e88]:
+        - link "Indexing" [ref=e89] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/
+      - listitem [ref=e90]:
+        - link "SQL" [ref=e91] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/sql/sql-tutorial/
+      - listitem [ref=e92]:
+        - link "Compiler Design" [ref=e93] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/compiler-design/compiler-design-tutorials/
+    - generic [ref=e95]:
+      - generic [ref=e97]:
+        - generic [ref=e99]:
+          - listitem [ref=e102] [cursor=pointer]:
+            - link "Ace GATE 2027" [ref=e103]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+          - generic [ref=e104]:
+            - generic [ref=e106] [cursor=pointer]:
+              - generic [ref=e108]: Basics of DBMS
+              - list:
+                - listitem [ref=e110]:
+                  - link "Introduction of DBMS" [ref=e111]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-dbms-database-management-system-set-1/
+                    - generic [ref=e112]: Introduction of DBMS
+                - listitem [ref=e113]:
+                  - link "History of DBMS" [ref=e114]:
+                    - /url: https://www.geeksforgeeks.org/dbms/history-of-dbms/
+                    - generic [ref=e115]: History of DBMS
+                - listitem [ref=e116]:
+                  - link "Types of DBMS Architecture" [ref=e117]:
+                    - /url: https://www.geeksforgeeks.org/dbms/dbms-architecture-2-level-3-level/
+                    - generic [ref=e118]: Types of DBMS Architecture
+                - listitem [ref=e119]:
+                  - link "Difference between File System and DBMS" [ref=e120]:
+                    - /url: https://www.geeksforgeeks.org/dbms/difference-between-file-system-and-dbms/
+                    - generic [ref=e121]: Difference between File System and DBMS
+            - generic [ref=e123] [cursor=pointer]:
+              - generic [ref=e125]: ER & Relational Model
+              - list:
+                - listitem [ref=e127]:
+                  - link "Introduction of ER Model" [ref=e128]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-er-model/
+                    - generic [ref=e129]: Introduction of ER Model
+                - listitem [ref=e130]:
+                  - link "Structural Constraints of Relationships in ER Model" [ref=e131]:
+                    - /url: https://www.geeksforgeeks.org/dbms/structural-constraints-of-relationships-in-er-model/
+                    - generic [ref=e132]: Structural Constraints of Relationships in ER Model
+                - listitem [ref=e133]:
+                  - link "Generalization, Specialization and Aggregation in ER Model" [ref=e134]:
+                    - /url: https://www.geeksforgeeks.org/dbms/generalization-specialization-and-aggregation-in-er-model/
+                    - generic [ref=e135]: Generalization, Specialization and Aggregation in ER Model
+                - listitem [ref=e136]:
+                  - link "Introduction of Relational Model and Codd Rules in DBMS" [ref=e137]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-relational-model-and-codd-rules-in-dbms/
+                    - generic [ref=e138]: Introduction of Relational Model and Codd Rules in DBMS
+                - listitem [ref=e139]:
+                  - link "Keys in Relational Model" [ref=e140]:
+                    - /url: https://www.geeksforgeeks.org/dbms/types-of-keys-in-relational-model-candidate-super-primary-alternate-and-foreign/
+                    - generic [ref=e141]: Keys in Relational Model
+                - listitem [ref=e142]:
+                  - link "Mapping from ER Model to Relational Model" [ref=e143]:
+                    - /url: https://www.geeksforgeeks.org/dbms/mapping-from-er-model-to-relational-model/
+                    - generic [ref=e144]: Mapping from ER Model to Relational Model
+                - listitem [ref=e145]:
+                  - link "Strategies for Schema design in DBMS" [ref=e146]:
+                    - /url: https://www.geeksforgeeks.org/dbms/strategies-for-schema-design-in-dbms/
+                    - generic [ref=e147]: Strategies for Schema design in DBMS
+            - generic [ref=e149] [cursor=pointer]:
+              - generic [ref=e151]: Relational Algebra
+              - list:
+                - listitem [ref=e153]:
+                  - link "Introduction to Relational Algebra in DBMS" [ref=e154]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-relational-algebra-in-dbms/
+                    - generic [ref=e155]: Introduction to Relational Algebra in DBMS
+                - listitem [ref=e156]:
+                  - link "SQL Joins (Inner, Left, Right and Full Join)" [ref=e157]:
+                    - /url: https://www.geeksforgeeks.org/sql/sql-join-set-1-inner-left-right-and-full-joins/
+                    - generic [ref=e158]: SQL Joins (Inner, Left, Right and Full Join)
+                - listitem [ref=e159]:
+                  - link "Join operation Vs Nested query in DBMS" [ref=e160]:
+                    - /url: https://www.geeksforgeeks.org/interview-experiences/join-operation-vs-nested-query-in-dbms/
+                    - generic [ref=e161]: Join operation Vs Nested query in DBMS
+                - listitem [ref=e162]:
+                  - link "Tuple Relational Calculus (TRC) in DBMS" [ref=e163]:
+                    - /url: https://www.geeksforgeeks.org/dbms/tuple-relational-calculus-trc-in-dbms/
+                    - generic [ref=e164]: Tuple Relational Calculus (TRC) in DBMS
+                - listitem [ref=e165]:
+                  - link "Domain Relational Calculus in DBMS" [ref=e166]:
+                    - /url: https://www.geeksforgeeks.org/dbms/domain-relational-calculus-in-dbms/
+                    - generic [ref=e167]: Domain Relational Calculus in DBMS
+            - generic [ref=e169] [cursor=pointer]:
+              - generic [ref=e171]: Functional Dependencies & Normalisation
+              - list:
+                - listitem [ref=e173]:
+                  - link "Attribute Closure in DBMS" [ref=e174]:
+                    - /url: https://www.geeksforgeeks.org/dbms/functional-dependency-and-attribute-closure/
+                    - generic [ref=e175]: Attribute Closure in DBMS
+                - listitem [ref=e176]:
+                  - link "Armstrong's Axioms in Functional Dependency in DBMS" [ref=e177]:
+                    - /url: https://www.geeksforgeeks.org/dbms/armstrongs-axioms-in-functional-dependency-in-dbms/
+                    - generic [ref=e178]: Armstrong's Axioms in Functional Dependency in DBMS
+                - listitem [ref=e179]:
+                  - link "Canonical Cover of Functional Dependencies in DBMS" [ref=e180]:
+                    - /url: https://www.geeksforgeeks.org/dbms/canonical-cover-of-functional-dependencies-in-dbms/
+                    - generic [ref=e181]: Canonical Cover of Functional Dependencies in DBMS
+                - listitem [ref=e182]:
+                  - link "Normal Forms in DBMS" [ref=e183]:
+                    - /url: https://www.geeksforgeeks.org/dbms/normal-forms-in-dbms/
+                    - generic [ref=e184]: Normal Forms in DBMS
+                - listitem [ref=e185]:
+                  - link "The Problem of Redundancy in Database" [ref=e186]:
+                    - /url: https://www.geeksforgeeks.org/dbms/the-problem-of-redundancy-in-database/
+                    - generic [ref=e187]: The Problem of Redundancy in Database
+                - listitem [ref=e188]:
+                  - link "Lossless Join and Dependency Preserving Decomposition" [ref=e189]:
+                    - /url: https://www.geeksforgeeks.org/dbms/lossless-join-and-dependency-preserving-decomposition/
+                    - generic [ref=e190]: Lossless Join and Dependency Preserving Decomposition
+                - listitem [ref=e191]:
+                  - link "Denormalization in Databases" [ref=e192]:
+                    - /url: https://www.geeksforgeeks.org/dbms/denormalization-in-databases/
+                    - generic [ref=e193]: Denormalization in Databases
+            - generic [ref=e195] [cursor=pointer]:
+              - generic [ref=e197]: Transactions & Concurrency Control
+              - list:
+                - listitem [ref=e199]:
+                  - link "ACID Properties in DBMS" [ref=e200]:
+                    - /url: https://www.geeksforgeeks.org/dbms/acid-properties-in-dbms/
+                    - generic [ref=e201]: ACID Properties in DBMS
+                - listitem [ref=e202]:
+                  - link "Types of Schedules in DBMS" [ref=e203]:
+                    - /url: https://www.geeksforgeeks.org/dbms/types-of-schedules-in-dbms/
+                    - generic [ref=e204]: Types of Schedules in DBMS
+                - listitem [ref=e205]:
+                  - link "Concurrency Control in DBMS" [ref=e206]:
+                    - /url: https://www.geeksforgeeks.org/dbms/concurrency-control-in-dbms/
+                    - generic [ref=e207]: Concurrency Control in DBMS
+                - listitem [ref=e208]:
+                  - link "Graph Based Concurrency Control Protocol in DBMS" [ref=e209]:
+                    - /url: https://www.geeksforgeeks.org/dbms/graph-based-concurrency-control-protocol-in-dbms/
+                    - generic [ref=e210]: Graph Based Concurrency Control Protocol in DBMS
+                - listitem [ref=e211]:
+                  - link "Multiple Granularity Locking in DBMS" [ref=e212]:
+                    - /url: https://www.geeksforgeeks.org/dbms/multiple-granularity-locking-in-dbms/
+                    - generic [ref=e213]: Multiple Granularity Locking in DBMS
+                - listitem [ref=e214]:
+                  - link "Database Recovery Techniques in DBMS" [ref=e215]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-recovery-techniques-in-dbms/
+                    - generic [ref=e216]: Database Recovery Techniques in DBMS
+                - listitem [ref=e217]:
+                  - link "Deadlock in DBMS" [ref=e218]:
+                    - /url: https://www.geeksforgeeks.org/dbms/deadlock-in-dbms/
+                    - generic [ref=e219]: Deadlock in DBMS
+            - generic [ref=e221] [cursor=pointer]:
+              - generic [ref=e223]: Advanced DBMS
+              - list:
+                - listitem [ref=e225]:
+                  - link "Indexing in Databases" [ref=e226]:
+                    - /url: https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/
+                    - generic [ref=e227]: Indexing in Databases
+                - listitem [ref=e228]:
+                  - link "Introduction of B Tree" [ref=e229]:
+                    - /url: https://www.geeksforgeeks.org/dsa/introduction-of-b-tree-2/
+                    - generic [ref=e230]: Introduction of B Tree
+                - listitem [ref=e231]:
+                  - link "Introduction of B+ Tree" [ref=e232]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-b-tree/
+                    - generic [ref=e233]: Introduction of B+ Tree
+                - listitem [ref=e234]:
+                  - link "Bitmap Indexing in DBMS" [ref=e235]:
+                    - /url: https://www.geeksforgeeks.org/dbms/bitmap-indexing-in-dbms/
+                    - generic [ref=e236]: Bitmap Indexing in DBMS
+                - listitem [ref=e237]:
+                  - link "Inverted Index" [ref=e238]:
+                    - /url: https://www.geeksforgeeks.org/dbms/inverted-index/
+                    - generic [ref=e239]: Inverted Index
+                - listitem [ref=e240]:
+                  - link "SQL Queries on Clustered and Non-Clustered Indexes" [ref=e241]:
+                    - /url: https://www.geeksforgeeks.org/sql/sql-queries-on-clustered-and-non-clustered-indexes/
+                    - generic [ref=e242]: SQL Queries on Clustered and Non-Clustered Indexes
+                - listitem [ref=e243]:
+                  - link "File Organization in DBMS" [ref=e244]:
+                    - /url: https://www.geeksforgeeks.org/dbms/file-organization-in-dbms-set-1/
+                    - generic [ref=e245]: File Organization in DBMS
+            - generic [ref=e247] [cursor=pointer]:
+              - generic [ref=e249]: Practice Questions
+              - list:
+                - listitem [ref=e251]:
+                  - link "Last Minute Notes - DBMS" [ref=e252]:
+                    - /url: https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/
+                    - generic [ref=e253]: Last Minute Notes - DBMS
+                - listitem [ref=e254]:
+                  - link "DBMS Interview Questions with Answers" [ref=e255]:
+                    - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions/
+                    - generic [ref=e256]: DBMS Interview Questions with Answers
+                - listitem [ref=e257]:
+                  - link "Commonly asked DBMS Interview Questions | Set 2" [ref=e258]:
+                    - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions-set-2/
+                    - generic [ref=e259]: Commonly asked DBMS Interview Questions | Set 2
+                - listitem [ref=e260]:
+                  - link "Database Management System - GATE CSE Previous Year Questions" [ref=e261]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-system-gate-questions/
+                    - generic [ref=e262]: Database Management System - GATE CSE Previous Year Questions
+          - listitem [ref=e263]:
+            - link "GATE Preparation Explore" [ref=e264] [cursor=pointer]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+              - generic [ref=e265]: GATE Preparation
+              - generic [ref=e266]: Explore
+        - generic [ref=e267]:
+          - generic [ref=e270]:
+            - img [ref=e272]
+            - paragraph [ref=e275]: Struggling to Improve Your GATE Rank?
+          - heading "Join the GATE Rank Booster Program" [level=4] [ref=e276]
+          - link "Enrol Now" [ref=e277] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/courses/category/gate?courseFeeType=paid#rank-booster
+            - generic [ref=e278]: Enrol Now
+            - img [ref=e279]
+      - generic [ref=e283]:
+        - generic [ref=e284]:
+          - generic [ref=e286]:
+            - heading "Types of DBMS Architecture" [level=1] [ref=e288]
+            - generic [ref=e289]:
+              - generic [ref=e290]: "Last Updated : 2 Apr, 2026"
+              - list [ref=e298] [cursor=pointer]:
+                - listitem
+                - listitem
+                - listitem
+          - generic [ref=e303]:
+            - paragraph [ref=e304]: A DBMS architecture defines how users interact with the database to read, write, or update information. A well-designed architecture and schema (a blueprint detailing tables, fields, and relationships) ensures data consistency, improves performance, and keeps data secure.
+            - paragraph [ref=e305]: "According to the usage and requirements, there are several types of DBMS architectures:"
+            - list [ref=e306]:
+              - listitem [ref=e307]: 1-Tier Architecture
+              - listitem [ref=e308]: 2-Tier Architecture
+              - listitem [ref=e309]: 3-Tier Architecture
+            - heading "1-Tier Architecture" [level=2] [ref=e310]
+            - paragraph [ref=e311]:
+              - text: "1-Tier Architecture: the user works directly with the"
+              - link "database" [ref=e312] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/dbms/what-is-database/
+              - text: on the same system. This means the client, server, and database are all in one application. The user can open the application, interact with the data, and perform tasks without needing a separate server or network connection.
+            - figure "DBMS 1-Tier Architecture" [ref=e313]:
+              - img "single_tier_architecture" [ref=e314]
+              - generic [ref=e315]: DBMS 1-Tier Architecture
+            - list [ref=e316]:
+              - listitem [ref=e317]: A common example is Microsoft Excel. Everything from the user interface to the logic and data storage happens on the same device. The user enters data, performs calculations and saves files directly on their computer.
+              - listitem [ref=e318]: This setup is simple and easy to use, making it ideal for personal or standalone applications. It does not require a network or complex setup, which is why it's often used in small-scale or individual use cases.
+              - listitem [ref=e319]: This architecture is simple and works well for personal, standalone applications where no external server or network connection is needed.
+            - heading "Advantages" [level=3] [ref=e320]
+            - list [ref=e321]:
+              - listitem [ref=e322]:
+                - strong [ref=e324]: "Simple Architecture:"
+                - text: Only a single machine is required to maintain it.
+              - listitem [ref=e325]:
+                - strong [ref=e327]: "Cost-Effective:"
+                - text: No additional hardware is required for implementing 1-Tier Architecture.
+              - listitem [ref=e328]:
+                - strong [ref=e330]: "Easy to Implement:"
+                - text: It is mostly used in small projects.
+            - heading "Disadvantages" [level=3] [ref=e331]
+            - list [ref=e332]:
+              - listitem [ref=e333]:
+                - strong [ref=e335]: "Limited to Single User:"
+                - text: It’s not designed for multiple users or teamwork.
+              - listitem [ref=e336]:
+                - strong [ref=e338]: "Poor Security:"
+                - text: Everything is on the same machine, if someone gets access to the system, they can access both the data and the application easily.
+              - listitem [ref=e339]:
+                - strong [ref=e341]: "No Centralized Control:"
+                - text: Data is stored locally, so there's no central database. This makes it hard to manage or back up data across multiple devices.
+              - listitem [ref=e342]:
+                - strong [ref=e344]: "Hard to Share Data:"
+                - text: Everything is stored on one computer.
+            - heading "2-Tier Architecture" [level=2] [ref=e345]
+            - paragraph [ref=e346]:
+              - text: The 2-tier architecture is similar to a basic
+              - link "client-server model" [ref=e347] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/system-design/client-server-model/
+              - text: . The application at the client end directly communicates with the database on the server side. APIs like ODBC and JDBC are used for this interaction. The server side is responsible for providing query processing and transaction management functionalities.
+            - figure "DBMS 2-Tier Architecture" [ref=e348]:
+              - img "2_tier" [ref=e349]
+              - generic [ref=e350]: DBMS 2-Tier Architecture
+            - list [ref=e351]:
+              - listitem [ref=e352]: "On the client side, the user interfaces and application programs are run. The application on the client side establishes a connection with the server side to communicate with the DBMS. For Example: A Library Management System used in schools or small organizations is a classic example of two-tier architecture."
+              - listitem [ref=e353]:
+                - strong [ref=e355]: "Client Layer (Tier 1):"
+                - text: This is the user interface that library staff or users interact with. For example they might use a desktop application to search for books, issue them, or check due dates.
+              - listitem [ref=e356]:
+                - strong [ref=e358]: "Database Layer (Tier 2):"
+                - text: The database server stores all the library records such as book details, user information and transaction logs.
+              - listitem [ref=e359]: The client layer sends a request (like searching for a book) to the database layer which processes it and sends back the result. This separation allows the client to focus on the user interface, while the server handles data storage and retrieval.
+            - heading "Advantages" [level=3] [ref=e360]
+            - list [ref=e361]:
+              - listitem [ref=e362]:
+                - strong [ref=e364]: "Easy to Access:"
+                - text: Makes fast retrieval.
+              - listitem [ref=e365]:
+                - strong [ref=e367]: "Scalable:"
+                - text: By adding clients or upgrading hardware.
+              - listitem [ref=e368]:
+                - strong [ref=e370]: "Low Cost:"
+                - text: 2-Tier Architecture is cheaper than 3-Tier Architecture and
+                - link "Multi-Tier Architecture" [ref=e371] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/multi-tier-architecture-of-data-warehouse/
+                - text: .
+              - listitem [ref=e372]:
+                - strong [ref=e374]: "Easy Deployment:"
+                - text: Easier to deploy than 3-Tier Architecture.
+              - listitem [ref=e375]:
+                - strong [ref=e377]: "Simple:"
+                - text: It consists only two components.
+            - heading "Disadvantages" [level=3] [ref=e378]
+            - list [ref=e379]:
+              - listitem [ref=e380]:
+                - strong [ref=e382]: "Limited Scalability:"
+                - text: As the number of users increases, the system performance can slow down because the server gets overloaded with too many requests.
+              - listitem [ref=e383]:
+                - strong [ref=e385]: "Security Issues:"
+                - text: Clients connect directly to the database, which can make the system more vulnerable to attacks or data leaks.
+              - listitem [ref=e386]:
+                - strong [ref=e388]: "Tight Coupling:"
+                - text: If the database changes, the client application often needs to be updated too.
+              - listitem [ref=e389]:
+                - strong [ref=e391]: "Difficult Maintenance:"
+                - text: Managing updates, fixing bugs, or adding features becomes harder
+            - heading "3-Tier Architecture" [level=2] [ref=e392]
+            - paragraph [ref=e393]:
+              - text: In
+              - link "3-Tier Architecture" [ref=e394] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/dbms/introduction-of-3-tier-architecture-in-dbms-set-2/
+              - text: ", there is another layer between the client and the server. The client does not directly communicate with the server. Instead, it interacts with an application server which further communicates with the database system and then the query processing and transaction management takes place. This intermediate layer acts as a medium for the exchange of partially processed data between the server and the client. This type of architecture is used in the case of large web applications."
+            - figure "DBMS 3-Tier Architecture" [ref=e395]:
+              - img "3_tier" [ref=e396]
+              - generic [ref=e397]: DBMS 3-Tier Architecture
+            - paragraph [ref=e398]:
+              - strong [ref=e400]: "Example:"
+              - text: E-commerce Store
+            - list [ref=e401]:
+              - listitem [ref=e402]:
+                - strong [ref=e404]: User
+                - text: ": You visit an online store, search for a product and add it to your cart."
+              - listitem [ref=e405]:
+                - strong [ref=e407]: Processing
+                - text: ": The system checks if the product is in stock, calculates the total price and applies any discounts."
+              - listitem [ref=e408]:
+                - strong [ref=e410]: Database
+                - text: ": The product details, your cart and order history are stored in the database for future reference."
+            - heading "Advantages" [level=3] [ref=e411]
+            - list [ref=e412]:
+              - listitem [ref=e413]:
+                - strong [ref=e415]: "Enhanced scalability:"
+                - text: Due to the distributed deployment of application servers. Now, individual connections need not be made between the client and server.
+              - listitem [ref=e416]:
+                - strong [ref=e418]: "Data Integrity:"
+                - text: There is a middle layer between the client and the server, data corruption can be avoided/removed.
+              - listitem [ref=e419]:
+                - strong [ref=e421]: "Security:"
+                - text: This type of model prevents direct interaction of the client with the server thereby reducing access to unauthorized data.
+            - heading "Disadvantages" [level=3] [ref=e422]
+            - list [ref=e423]:
+              - listitem [ref=e424]:
+                - strong [ref=e426]: "More Complex:"
+                - text: Communication Points are also doubled in 3-Tier Architecture.
+              - listitem [ref=e427]:
+                - strong [ref=e429]: "Difficult to Interact:"
+                - text: This sort of interaction to take place due to the presence of middle layers.
+              - listitem [ref=e430]:
+                - strong [ref=e432]: "Slower Response Time:"
+                - text: Since the request passes through an extra layer (application server), it may take more time to get a response compared to 2-Tier systems.
+              - listitem [ref=e433]:
+                - strong [ref=e435]: "Higher Cost:"
+                - text: Setting up and maintaining three separate layers (client, server and database) requires more hardware, software and skilled people. This makes it more expensive.
+        - generic [ref=e437]:
+          - iframe [ref=e438]:
+            - region "Video Player" [ref=f1e3]:
+              - application [ref=f1e4]
+              - button "Play Video" [ref=f1e6] [cursor=pointer]:
+                - text: 
+                - generic [ref=f1e7]: Play Video
+              - text:            
+          - generic [ref=e439]:
+            - generic [ref=e440]: "Lect-4: DBMS architectures (1-tier, 2-tier, 3-tier) (Final)"
+            - link "Visit Course course link icon" [ref=e441] [cursor=pointer]:
+              - /url: https://gfgcdn.com/tu/U4D/
+              - generic [ref=e442]: Visit Course
+              - img "course link icon" [ref=e443]
+        - generic [ref=e444]:
+          - generic [ref=e445]:
+            - generic [ref=e446]: Suggested Quiz
+            - generic [ref=e447]:
+              - button "reset" [ref=e448] [cursor=pointer]:
+                - img "reset" [ref=e449]
+              - paragraph [ref=e450]: 5 Questions
+          - generic [ref=e452]:
+            - generic [ref=e454]:
+              - paragraph [ref=e457]: In which architecture is the entire database system located on a single machine?
+              - list [ref=e458]:
+                - listitem [ref=e459] [cursor=pointer]:
+                  - generic [ref=e460]:
+                    - generic [ref=e462]: A
+                    - paragraph [ref=e464]: Client-Server Architecture
+                - listitem [ref=e465] [cursor=pointer]:
+                  - generic [ref=e466]:
+                    - generic [ref=e468]: B
+                    - paragraph [ref=e470]: Two-Tier Architecture
+                - listitem [ref=e471] [cursor=pointer]:
+                  - generic [ref=e472]:
+                    - generic [ref=e474]: C
+                    - paragraph [ref=e476]: One-Tier Architecture
+                - listitem [ref=e477] [cursor=pointer]:
+                  - generic [ref=e478]:
+                    - generic [ref=e480]: D
+                    - paragraph [ref=e482]: Three-Tier Architecture
+            - generic [ref=e484]:
+              - paragraph [ref=e487]: In Two-Tier Architecture, the client communicates directly with?
+              - list [ref=e488]:
+                - listitem [ref=e489] [cursor=pointer]:
+                  - generic [ref=e490]:
+                    - generic [ref=e492]: A
+                    - paragraph [ref=e494]: Application Server
+                - listitem [ref=e495] [cursor=pointer]:
+                  - generic [ref=e496]:
+                    - generic [ref=e498]: B
+                    - paragraph [ref=e500]: Database Server
+                - listitem [ref=e501] [cursor=pointer]:
+                  - generic [ref=e502]:
+                    - generic [ref=e504]: C
+                    - paragraph [ref=e506]: Web Server
+                - listitem [ref=e507] [cursor=pointer]:
+                  - generic [ref=e508]:
+                    - generic [ref=e510]: D
+                    - paragraph [ref=e512]: File Server
+            - generic [ref=e514]:
+              - paragraph [ref=e517]: Which architecture provides better security and scalability?
+              - list [ref=e518]:
+                - listitem [ref=e519] [cursor=pointer]:
+                  - generic [ref=e520]:
+                    - generic [ref=e522]: A
+                    - paragraph [ref=e524]: One-Tier
+                - listitem [ref=e525] [cursor=pointer]:
+                  - generic [ref=e526]:
+                    - generic [ref=e528]: B
+                    - paragraph [ref=e530]: Two-Tier
+                - listitem [ref=e531] [cursor=pointer]:
+                  - generic [ref=e532]:
+                    - generic [ref=e534]: C
+                    - paragraph [ref=e536]: Three-Tier
+                - listitem [ref=e537] [cursor=pointer]:
+                  - generic [ref=e538]:
+                    - generic [ref=e540]: D
+                    - paragraph [ref=e542]: File System
+            - generic [ref=e544]:
+              - paragraph [ref=e547]: Which layer in 3-tier architecture communicates with the database directly?
+              - list [ref=e548]:
+                - listitem [ref=e549] [cursor=pointer]:
+                  - generic [ref=e550]:
+                    - generic [ref=e552]: A
+                    - paragraph [ref=e554]: Presentation Layer
+                - listitem [ref=e555] [cursor=pointer]:
+                  - generic [ref=e556]:
+                    - generic [ref=e558]: B
+                    - paragraph [ref=e560]: Application Layer
+                - listitem [ref=e561] [cursor=pointer]:
+                  - generic [ref=e562]:
+                    - generic [ref=e564]: C
+                    - paragraph [ref=e566]: Data Layer
+                - listitem [ref=e567] [cursor=pointer]:
+                  - generic [ref=e568]:
+                    - generic [ref=e570]: D
+                    - paragraph [ref=e572]: Security Layer
+            - generic [ref=e574]:
+              - paragraph [ref=e577]: "Three-Tier Architecture consists of:"
+              - list [ref=e578]:
+                - listitem [ref=e579] [cursor=pointer]:
+                  - generic [ref=e580]:
+                    - generic [ref=e582]: A
+                    - paragraph [ref=e584]: Client, Database, Hardware
+                - listitem [ref=e585] [cursor=pointer]:
+                  - generic [ref=e586]:
+                    - generic [ref=e588]: B
+                    - paragraph [ref=e590]: Client, Application Server, Database Server
+                - listitem [ref=e591] [cursor=pointer]:
+                  - generic [ref=e592]:
+                    - generic [ref=e594]: C
+                    - paragraph [ref=e596]: User, File System, Database
+                - listitem [ref=e597] [cursor=pointer]:
+                  - generic [ref=e598]:
+                    - generic [ref=e600]: D
+                    - paragraph [ref=e602]: Client, Server, Internet
+            - generic [ref=e604]:
+              - generic [ref=e605]:
+                - img "success" [ref=e607]
+                - generic [ref=e608]: Quiz Completed Successfully
+              - generic [ref=e609]:
+                - paragraph [ref=e610]: Your Score :0/5
+                - paragraph [ref=e611]:
+                  - text: "Accuracy :"
+                  - generic [ref=e612]: 0%
+          - generic [ref=e614]:
+            - generic [ref=e615] [cursor=pointer]: Login to View Explanation
+            - generic [ref=e616]:
+              - paragraph [ref=e617]:
+                - strong [ref=e618]: "1"
+                - text: /5
+              - generic [ref=e619]:
+                - button "< Previous" [disabled] [ref=e620] [cursor=pointer]
+                - button "Next >" [ref=e621] [cursor=pointer]
+        - generic [ref=e622]:
+          - generic [ref=e625] [cursor=pointer]: Comment
+          - generic [ref=e628]:
+            - generic [ref=e631]:
+              - link "K" [ref=e633] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/user/kartik/
+                - paragraph [ref=e635]: K
+              - link "author profile" [ref=e637] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/user/kartik/
+                - text: kartik
+            - button "like article" [ref=e640] [cursor=pointer]:
+              - figure [ref=e642]: "509"
+        - generic [ref=e648]:
+          - generic [ref=e649]: "Article Tags:"
+          - link "DBMS" [ref=e651] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/category/computer-subject/dbms/
+          - link "GATE CS" [ref=e653] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/category/gate-cs/
+          - link "DBMS Basics" [ref=e655] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/tag/dbms-basics/
+      - generic [ref=e657]:
+        - complementary [ref=e658]
+        - complementary
+        - generic:
+          - complementary
+          - complementary
+    - region "Notifications Alt+T"
+    - contentinfo [ref=e664]:
+      - generic [ref=e665]:
+        - generic [ref=e666]:
+          - link "GeeksforGeeks" [ref=e667] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/
+            - img "GeeksforGeeks" [ref=e668]
+          - generic [ref=e669]:
+            - generic [ref=e670]:
+              - img "location" [ref=e671]
+              - generic [ref=e672]: "Corporate & Communications Address:"
+            - generic [ref=e673]: A-143, 7th Floor, Sovereign Corporate Tower, Sector- 136, Noida, Uttar Pradesh (201305)
+          - generic [ref=e674]:
+            - generic [ref=e675]:
+              - img "location" [ref=e676]
+              - generic [ref=e677]: "Registered Address:"
+            - generic [ref=e678]: K 061, Tower K, Gulshan Vivante Apartment, Sector 137, Noida, Gautam Buddh Nagar, Uttar Pradesh, 201305
+          - generic [ref=e679]:
+            - generic [ref=e680]:
+              - link "GeeksforGeeks Linkedin" [ref=e681] [cursor=pointer]:
+                - /url: https://in.linkedin.com/company/geeksforgeeks
+              - link "GeeksforGeeks Instagram" [ref=e683] [cursor=pointer]:
+                - /url: https://www.instagram.com/geeks_for_geeks/
+              - link "GeeksforGeeks Twitter" [ref=e685] [cursor=pointer]:
+                - /url: https://twitter.com/geeksforgeeks
+              - link "GeeksforGeeks Facebook" [ref=e687] [cursor=pointer]:
+                - /url: https://www.facebook.com/geeksforgeeks.org/
+              - link "GeeksforGeeks Youtube" [ref=e689] [cursor=pointer]:
+                - /url: https://www.youtube.com/geeksforgeeksvideos
+            - generic [ref=e691]:
+              - link "GFG App on Play Store" [ref=e692] [cursor=pointer]:
+                - /url: https://geeksforgeeksapp.page.link/gfg-app
+                - img "GFG App on Play Store" [ref=e693]
+              - link "GFG App on App Store" [ref=e694] [cursor=pointer]:
+                - /url: https://geeksforgeeksapp.page.link/gfg-app
+                - img "GFG App on App Store" [ref=e695]
+        - generic [ref=e696]:
+          - list [ref=e697]:
+            - listitem [ref=e698]: Company
+            - listitem [ref=e699]:
+              - link "About Us" [ref=e700] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/about/
+            - listitem [ref=e701]:
+              - link "Legal" [ref=e702] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/legal/
+            - listitem [ref=e703]:
+              - link "Privacy Policy" [ref=e704] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/legal/privacy-policy/
+            - listitem [ref=e705]:
+              - link "Careers" [ref=e706] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/jobs?search=geeksforgeeks&tab_type=featured
+            - listitem [ref=e707]:
+              - link "Contact Us" [ref=e708] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/about/contact-us/
+            - listitem [ref=e709]:
+              - link "Corporate Solution" [ref=e710] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gfg-corporate-solution/
+            - listitem [ref=e711]:
+              - link "Campus Training Program" [ref=e712] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/campus-training-program/
+          - list [ref=e713]:
+            - listitem [ref=e714]: Explore
+            - listitem [ref=e715]:
+              - link "POTD" [ref=e716] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/problem-of-the-day
+            - listitem [ref=e717]:
+              - link "Practice Problems" [ref=e718] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/explore?page=1&sortBy=submissions
+            - listitem [ref=e719]:
+              - link "Connect" [ref=e720] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/connect/home
+            - listitem [ref=e721]:
+              - link "Blogs" [ref=e722] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/category/blogs/?type=recent
+            - listitem [ref=e723]:
+              - link "Upskill Courses" [ref=e724] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses
+          - list [ref=e725]:
+            - listitem [ref=e726]: Tutorials
+            - listitem [ref=e727]:
+              - link "Programming Languages" [ref=e728] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/computer-science-fundamentals/programming-language-tutorials/
+            - listitem [ref=e729]:
+              - link "DSA" [ref=e730] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/
+            - listitem [ref=e731]:
+              - link "Web Technology" [ref=e732] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/web-tech/web-technology/
+            - listitem [ref=e733]:
+              - link "AI, ML & Data Science" [ref=e734] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/
+            - listitem [ref=e735]:
+              - link "DevOps" [ref=e736] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/devops/devops-tutorial/
+            - listitem [ref=e737]:
+              - link "CS Core Subjects" [ref=e738] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gate/gate-exam-tutorial/
+            - listitem [ref=e739]:
+              - link "GATE" [ref=e740] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gate/gate-exam-tutorial/
+            - listitem [ref=e741]:
+              - link "School Subjects" [ref=e742] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gfg-academy/geeksforgeeks-school/
+            - listitem [ref=e743]:
+              - link "Software and Tools" [ref=e744] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/websites-apps/software-and-tools-a-to-z-list/
+          - list [ref=e745]:
+            - listitem [ref=e746]: Courses
+            - listitem [ref=e747]:
+              - link "ML and Data Science" [ref=e748] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/machine-learning-data-science
+            - listitem [ref=e749]:
+              - link "DSA and Placements" [ref=e750] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/dsa-placements
+            - listitem [ref=e751]:
+              - link "Web Development" [ref=e752] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/development-testing
+            - listitem [ref=e753]:
+              - link "Data Science" [ref=e754] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/machine-learning-data-science
+            - listitem [ref=e755]:
+              - link "Programming Languages" [ref=e756] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/programming-languages
+            - listitem [ref=e757]:
+              - link "DevOps & Cloud" [ref=e758] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/cloud-devops
+            - listitem [ref=e759]:
+              - link "GATE" [ref=e760] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - listitem [ref=e761]:
+              - link "Trending Technologies" [ref=e762] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/trending-technologies/
+          - list [ref=e763]:
+            - listitem [ref=e764]: Offline Centers
+            - listitem [ref=e765]:
+              - link "Noida" [ref=e766] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=noida
+            - listitem [ref=e767]:
+              - link "Bengaluru" [ref=e768] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=bengaluru
+            - listitem [ref=e769]:
+              - link "Hyderabad" [ref=e770] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=hyderabad
+            - listitem [ref=e771]:
+              - link "Kolkata" [ref=e772] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?selectedOfflineCity=Kolkata
+          - list [ref=e773]:
+            - listitem [ref=e774]: Preparation Corner
+            - listitem [ref=e775]:
+              - link "Interview Corner" [ref=e776] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/interview-prep/interview-corner/
+            - listitem [ref=e777]:
+              - link "Aptitude" [ref=e778] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/aptitude/aptitude-questions-and-answers/
+            - listitem [ref=e779]:
+              - link "Puzzles" [ref=e780] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/aptitude/puzzles/
+            - listitem [ref=e781]:
+              - link "GfG 160" [ref=e782] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/gfg-160-series
+            - listitem [ref=e783]:
+              - link "System Design" [ref=e784] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/system-design/system-design-tutorial/
+      - generic [ref=e786]:
+        - link "@GeeksforGeeks, Sanchhaya Education Private Limited" [ref=e787] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/
+        - text: ","
+        - link "All rights reserved" [ref=e788] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/copyright-information/
+  - alert [ref=e789]

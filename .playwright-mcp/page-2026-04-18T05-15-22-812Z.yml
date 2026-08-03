@@ -1,0 +1,912 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "geeksforgeeks" [ref=e15] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/
+          - img "geeksforgeeks" [ref=e17]
+        - img "search icon" [ref=e20] [cursor=pointer]
+      - list [ref=e24]:
+        - listitem [ref=e25] [cursor=pointer]:
+          - button "Sign In" [ref=e27]
+        - listitem [ref=e28] [cursor=pointer]:
+          - generic [ref=e30]: Basics of DBMS
+        - listitem [ref=e32] [cursor=pointer]:
+          - generic [ref=e34]: ER & Relational Model
+        - listitem [ref=e36] [cursor=pointer]:
+          - generic [ref=e38]: Relational Algebra
+        - listitem [ref=e40] [cursor=pointer]:
+          - generic [ref=e42]: Functional Dependencies & Normalisation
+        - listitem [ref=e44] [cursor=pointer]:
+          - generic [ref=e46]: Transactions & Concurrency Control
+        - listitem [ref=e48] [cursor=pointer]:
+          - generic [ref=e50]: Advanced DBMS
+        - listitem [ref=e52] [cursor=pointer]:
+          - generic [ref=e54]: Practice Questions
+        - listitem [ref=e56]:
+          - link "GATE Preparation Course" [ref=e57] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - link "GATE Preparation" [ref=e59]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - generic [ref=e60]: Course
+        - listitem [ref=e61] [cursor=pointer]:
+          - button "Toggle GFG Theme" [ref=e63]
+    - list [ref=e73]:
+      - listitem [ref=e74]:
+        - link "DBMS Tutorial" [ref=e75] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/dbms/
+      - listitem [ref=e76]:
+        - link "Interview Questions" [ref=e77] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions/
+      - listitem [ref=e78]:
+        - link "Quizzes" [ref=e79] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/quizzes/50-dbms-mcqs-with-answers/
+      - listitem [ref=e80]:
+        - link "Acid Properties" [ref=e81] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/acid-properties-in-dbms/
+      - listitem [ref=e82]:
+        - link "ER Model" [ref=e83] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/introduction-of-er-model/
+      - listitem [ref=e84]:
+        - link "Data Warehousing" [ref=e85] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/data-warehousing/
+      - listitem [ref=e86]:
+        - link "Notes" [ref=e87] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/
+      - listitem [ref=e88]:
+        - link "Indexing" [ref=e89] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/
+      - listitem [ref=e90]:
+        - link "SQL" [ref=e91] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/sql/sql-tutorial/
+      - listitem [ref=e92]:
+        - link "Compiler Design" [ref=e93] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/compiler-design/compiler-design-tutorials/
+    - generic [ref=e95]:
+      - generic [ref=e97]:
+        - generic [ref=e99]:
+          - listitem [ref=e102] [cursor=pointer]:
+            - link "Ace GATE 2027" [ref=e103]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+          - generic [ref=e104]:
+            - generic [ref=e106] [cursor=pointer]:
+              - generic [ref=e108]: Basics of DBMS
+              - list:
+                - listitem [ref=e110]:
+                  - link "Introduction of DBMS" [ref=e111]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-dbms-database-management-system-set-1/
+                    - generic [ref=e112]: Introduction of DBMS
+                - listitem [ref=e113]:
+                  - link "History of DBMS" [ref=e114]:
+                    - /url: https://www.geeksforgeeks.org/dbms/history-of-dbms/
+                    - generic [ref=e115]: History of DBMS
+                - listitem [ref=e116]:
+                  - link "Types of DBMS Architecture" [ref=e117]:
+                    - /url: https://www.geeksforgeeks.org/dbms/dbms-architecture-2-level-3-level/
+                    - generic [ref=e118]: Types of DBMS Architecture
+                - listitem [ref=e119]:
+                  - link "Difference between File System and DBMS" [ref=e120]:
+                    - /url: https://www.geeksforgeeks.org/dbms/difference-between-file-system-and-dbms/
+                    - generic [ref=e121]: Difference between File System and DBMS
+            - generic [ref=e123] [cursor=pointer]:
+              - generic [ref=e125]: ER & Relational Model
+              - list:
+                - listitem [ref=e127]:
+                  - link "Introduction of ER Model" [ref=e128]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-er-model/
+                    - generic [ref=e129]: Introduction of ER Model
+                - listitem [ref=e130]:
+                  - link "Structural Constraints of Relationships in ER Model" [ref=e131]:
+                    - /url: https://www.geeksforgeeks.org/dbms/structural-constraints-of-relationships-in-er-model/
+                    - generic [ref=e132]: Structural Constraints of Relationships in ER Model
+                - listitem [ref=e133]:
+                  - link "Generalization, Specialization and Aggregation in ER Model" [ref=e134]:
+                    - /url: https://www.geeksforgeeks.org/dbms/generalization-specialization-and-aggregation-in-er-model/
+                    - generic [ref=e135]: Generalization, Specialization and Aggregation in ER Model
+                - listitem [ref=e136]:
+                  - link "Introduction of Relational Model and Codd Rules in DBMS" [ref=e137]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-relational-model-and-codd-rules-in-dbms/
+                    - generic [ref=e138]: Introduction of Relational Model and Codd Rules in DBMS
+                - listitem [ref=e139]:
+                  - link "Keys in Relational Model" [ref=e140]:
+                    - /url: https://www.geeksforgeeks.org/dbms/types-of-keys-in-relational-model-candidate-super-primary-alternate-and-foreign/
+                    - generic [ref=e141]: Keys in Relational Model
+                - listitem [ref=e142]:
+                  - link "Mapping from ER Model to Relational Model" [ref=e143]:
+                    - /url: https://www.geeksforgeeks.org/dbms/mapping-from-er-model-to-relational-model/
+                    - generic [ref=e144]: Mapping from ER Model to Relational Model
+                - listitem [ref=e145]:
+                  - link "Strategies for Schema design in DBMS" [ref=e146]:
+                    - /url: https://www.geeksforgeeks.org/dbms/strategies-for-schema-design-in-dbms/
+                    - generic [ref=e147]: Strategies for Schema design in DBMS
+            - generic [ref=e149] [cursor=pointer]:
+              - generic [ref=e151]: Relational Algebra
+              - list:
+                - listitem [ref=e153]:
+                  - link "Introduction to Relational Algebra in DBMS" [ref=e154]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-relational-algebra-in-dbms/
+                    - generic [ref=e155]: Introduction to Relational Algebra in DBMS
+                - listitem [ref=e156]:
+                  - link "SQL Joins (Inner, Left, Right and Full Join)" [ref=e157]:
+                    - /url: https://www.geeksforgeeks.org/sql/sql-join-set-1-inner-left-right-and-full-joins/
+                    - generic [ref=e158]: SQL Joins (Inner, Left, Right and Full Join)
+                - listitem [ref=e159]:
+                  - link "Join operation Vs Nested query in DBMS" [ref=e160]:
+                    - /url: https://www.geeksforgeeks.org/interview-experiences/join-operation-vs-nested-query-in-dbms/
+                    - generic [ref=e161]: Join operation Vs Nested query in DBMS
+                - listitem [ref=e162]:
+                  - link "Tuple Relational Calculus (TRC) in DBMS" [ref=e163]:
+                    - /url: https://www.geeksforgeeks.org/dbms/tuple-relational-calculus-trc-in-dbms/
+                    - generic [ref=e164]: Tuple Relational Calculus (TRC) in DBMS
+                - listitem [ref=e165]:
+                  - link "Domain Relational Calculus in DBMS" [ref=e166]:
+                    - /url: https://www.geeksforgeeks.org/dbms/domain-relational-calculus-in-dbms/
+                    - generic [ref=e167]: Domain Relational Calculus in DBMS
+            - generic [ref=e169] [cursor=pointer]:
+              - generic [ref=e171]: Functional Dependencies & Normalisation
+              - list:
+                - listitem [ref=e173]:
+                  - link "Attribute Closure in DBMS" [ref=e174]:
+                    - /url: https://www.geeksforgeeks.org/dbms/functional-dependency-and-attribute-closure/
+                    - generic [ref=e175]: Attribute Closure in DBMS
+                - listitem [ref=e176]:
+                  - link "Armstrong's Axioms in Functional Dependency in DBMS" [ref=e177]:
+                    - /url: https://www.geeksforgeeks.org/dbms/armstrongs-axioms-in-functional-dependency-in-dbms/
+                    - generic [ref=e178]: Armstrong's Axioms in Functional Dependency in DBMS
+                - listitem [ref=e179]:
+                  - link "Canonical Cover of Functional Dependencies in DBMS" [ref=e180]:
+                    - /url: https://www.geeksforgeeks.org/dbms/canonical-cover-of-functional-dependencies-in-dbms/
+                    - generic [ref=e181]: Canonical Cover of Functional Dependencies in DBMS
+                - listitem [ref=e182]:
+                  - link "Normal Forms in DBMS" [ref=e183]:
+                    - /url: https://www.geeksforgeeks.org/dbms/normal-forms-in-dbms/
+                    - generic [ref=e184]: Normal Forms in DBMS
+                - listitem [ref=e185]:
+                  - link "The Problem of Redundancy in Database" [ref=e186]:
+                    - /url: https://www.geeksforgeeks.org/dbms/the-problem-of-redundancy-in-database/
+                    - generic [ref=e187]: The Problem of Redundancy in Database
+                - listitem [ref=e188]:
+                  - link "Lossless Join and Dependency Preserving Decomposition" [ref=e189]:
+                    - /url: https://www.geeksforgeeks.org/dbms/lossless-join-and-dependency-preserving-decomposition/
+                    - generic [ref=e190]: Lossless Join and Dependency Preserving Decomposition
+                - listitem [ref=e191]:
+                  - link "Denormalization in Databases" [ref=e192]:
+                    - /url: https://www.geeksforgeeks.org/dbms/denormalization-in-databases/
+                    - generic [ref=e193]: Denormalization in Databases
+            - generic [ref=e195] [cursor=pointer]:
+              - generic [ref=e197]: Transactions & Concurrency Control
+              - list:
+                - listitem [ref=e199]:
+                  - link "ACID Properties in DBMS" [ref=e200]:
+                    - /url: https://www.geeksforgeeks.org/dbms/acid-properties-in-dbms/
+                    - generic [ref=e201]: ACID Properties in DBMS
+                - listitem [ref=e202]:
+                  - link "Types of Schedules in DBMS" [ref=e203]:
+                    - /url: https://www.geeksforgeeks.org/dbms/types-of-schedules-in-dbms/
+                    - generic [ref=e204]: Types of Schedules in DBMS
+                - listitem [ref=e205]:
+                  - link "Concurrency Control in DBMS" [ref=e206]:
+                    - /url: https://www.geeksforgeeks.org/dbms/concurrency-control-in-dbms/
+                    - generic [ref=e207]: Concurrency Control in DBMS
+                - listitem [ref=e208]:
+                  - link "Graph Based Concurrency Control Protocol in DBMS" [ref=e209]:
+                    - /url: https://www.geeksforgeeks.org/dbms/graph-based-concurrency-control-protocol-in-dbms/
+                    - generic [ref=e210]: Graph Based Concurrency Control Protocol in DBMS
+                - listitem [ref=e211]:
+                  - link "Multiple Granularity Locking in DBMS" [ref=e212]:
+                    - /url: https://www.geeksforgeeks.org/dbms/multiple-granularity-locking-in-dbms/
+                    - generic [ref=e213]: Multiple Granularity Locking in DBMS
+                - listitem [ref=e214]:
+                  - link "Database Recovery Techniques in DBMS" [ref=e215]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-recovery-techniques-in-dbms/
+                    - generic [ref=e216]: Database Recovery Techniques in DBMS
+                - listitem [ref=e217]:
+                  - link "Deadlock in DBMS" [ref=e218]:
+                    - /url: https://www.geeksforgeeks.org/dbms/deadlock-in-dbms/
+                    - generic [ref=e219]: Deadlock in DBMS
+            - generic [ref=e221] [cursor=pointer]:
+              - generic [ref=e223]: Advanced DBMS
+              - list:
+                - listitem [ref=e225]:
+                  - link "Indexing in Databases" [ref=e226]:
+                    - /url: https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/
+                    - generic [ref=e227]: Indexing in Databases
+                - listitem [ref=e228]:
+                  - link "Introduction of B Tree" [ref=e229]:
+                    - /url: https://www.geeksforgeeks.org/dsa/introduction-of-b-tree-2/
+                    - generic [ref=e230]: Introduction of B Tree
+                - listitem [ref=e231]:
+                  - link "Introduction of B+ Tree" [ref=e232]:
+                    - /url: https://www.geeksforgeeks.org/dbms/introduction-of-b-tree/
+                    - generic [ref=e233]: Introduction of B+ Tree
+                - listitem [ref=e234]:
+                  - link "Bitmap Indexing in DBMS" [ref=e235]:
+                    - /url: https://www.geeksforgeeks.org/dbms/bitmap-indexing-in-dbms/
+                    - generic [ref=e236]: Bitmap Indexing in DBMS
+                - listitem [ref=e237]:
+                  - link "Inverted Index" [ref=e238]:
+                    - /url: https://www.geeksforgeeks.org/dbms/inverted-index/
+                    - generic [ref=e239]: Inverted Index
+                - listitem [ref=e240]:
+                  - link "SQL Queries on Clustered and Non-Clustered Indexes" [ref=e241]:
+                    - /url: https://www.geeksforgeeks.org/sql/sql-queries-on-clustered-and-non-clustered-indexes/
+                    - generic [ref=e242]: SQL Queries on Clustered and Non-Clustered Indexes
+                - listitem [ref=e243]:
+                  - link "File Organization in DBMS" [ref=e244]:
+                    - /url: https://www.geeksforgeeks.org/dbms/file-organization-in-dbms-set-1/
+                    - generic [ref=e245]: File Organization in DBMS
+            - generic [ref=e247] [cursor=pointer]:
+              - generic [ref=e249]: Practice Questions
+              - list:
+                - listitem [ref=e251]:
+                  - link "Last Minute Notes - DBMS" [ref=e252]:
+                    - /url: https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/
+                    - generic [ref=e253]: Last Minute Notes - DBMS
+                - listitem [ref=e254]:
+                  - link "DBMS Interview Questions with Answers" [ref=e255]:
+                    - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions/
+                    - generic [ref=e256]: DBMS Interview Questions with Answers
+                - listitem [ref=e257]:
+                  - link "Commonly asked DBMS Interview Questions | Set 2" [ref=e258]:
+                    - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions-set-2/
+                    - generic [ref=e259]: Commonly asked DBMS Interview Questions | Set 2
+                - listitem [ref=e260]:
+                  - link "Database Management System - GATE CSE Previous Year Questions" [ref=e261]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-system-gate-questions/
+                    - generic [ref=e262]: Database Management System - GATE CSE Previous Year Questions
+          - listitem [ref=e263]:
+            - link "GATE Preparation Explore" [ref=e264] [cursor=pointer]:
+              - /url: https://www.geeksforgeeks.org/courses/category/gate
+              - generic [ref=e265]: GATE Preparation
+              - generic [ref=e266]: Explore
+        - generic [ref=e267]:
+          - generic [ref=e270]:
+            - img [ref=e272]
+            - paragraph [ref=e275]: Struggling to Improve Your GATE Rank?
+          - heading "Join the GATE Rank Booster Program" [level=4] [ref=e276]
+          - link "Enrol Now" [ref=e277] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/courses/category/gate?courseFeeType=paid#rank-booster
+            - generic [ref=e278]: Enrol Now
+            - img [ref=e279]
+      - generic [ref=e283]:
+        - generic [ref=e284]:
+          - generic [ref=e286]:
+            - heading "DBMS Tutorial" [level=1] [ref=e288]
+            - generic [ref=e289]:
+              - generic [ref=e290]: "Last Updated : 14 Mar, 2026"
+              - list [ref=e298] [cursor=pointer]:
+                - listitem
+                - listitem
+                - listitem
+          - generic [ref=e303]:
+            - paragraph [ref=e304]:
+              - text: A Database Management System (DBMS)
+              - strong [ref=e306]
+              - text: is software used to manage data from a database. It acts as an interface between the database and end users or applications, ensuring data is consistently organised, easily accessible, and secure.
+            - list [ref=e307]:
+              - listitem [ref=e308]: A database is a structured collection of data that is stored in an electronic device. The data can be text, video, image, or any other format.
+              - listitem [ref=e309]: A relational database stores data in the form of tables, and a NoSQL database stores data in the form of key-value pairs.
+              - listitem [ref=e310]: A DBMS is a software that allows to create, update, and retrieval of data in an organised way. It also provides security to the database.
+              - listitem [ref=e311]: Examples of relational DBMS are MySQL, Oracle, Microsoft SQL Server, PostgreSQL, and Snowflake.
+              - listitem [ref=e312]: Examples of NoSQL DBMS are MongoDB, Cassandra, DynamoDB, and Redis.
+            - figure "Database Management System" [ref=e313]:
+              - img "dbms_tutorial" [ref=e314]
+              - generic [ref=e315]: Database Management System
+            - heading "Introduction" [level=2] [ref=e316]
+            - paragraph [ref=e317]: Understand the basics of DBMS, explore how it works, and learn about different database architectures used in real-world systems.
+            - list [ref=e318]:
+              - listitem [ref=e319]:
+                - link "DBMS Introduction" [ref=e320] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-of-dbms-database-management-system-set-1/
+              - listitem [ref=e321]:
+                - link "Need for DBMS" [ref=e322] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/need-for-dbms/
+              - listitem [ref=e323]:
+                - link "DBMS Architectures (1, 2 and 3 Tier)" [ref=e324] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/dbms-architecture-2-level-3-level/
+            - heading "Entity Relationship Model" [level=2] [ref=e325]
+            - paragraph [ref=e326]: It is a conceptual model for designing a databases to represent real-world data using entities, attributes, and relationships.
+            - list [ref=e327]:
+              - listitem [ref=e328]:
+                - link "ER Model" [ref=e329] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-of-er-model/
+              - listitem [ref=e330]:
+                - link "Enhanced ER Model" [ref=e331] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/enhanced-er-model/
+              - listitem [ref=e332]:
+                - link "Minimization of ER Diagram" [ref=e333] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/minimization-of-er-diagrams/
+              - listitem [ref=e334]:
+                - link "Generalization, Specialization and Aggregation" [ref=e335] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/generalization-specialization-and-aggregation-in-er-model/
+              - listitem [ref=e336]:
+                - link "Recursive Relationships" [ref=e337] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/recursive-relationships-in-er-diagrams/
+            - heading "Relational Model and Functional Dependencies" [level=2] [ref=e338]
+            - paragraph [ref=e339]: Provides a structured way to organize data into tables and how queries are expressed mathematically and logically to retrieve data from relational databases.
+            - list [ref=e340]:
+              - listitem [ref=e341]:
+                - link "Relational Model" [ref=e342] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/relational-model-in-dbms/
+              - listitem [ref=e343]:
+                - link "Keys (Candidate, Super, Primary, Alternate and Foreign)" [ref=e344] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/types-of-keys-in-relational-model-candidate-super-primary-alternate-and-foreign/
+              - listitem [ref=e345]:
+                - link "Functional Dependency" [ref=e346] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/what-is-functional-dependency-in-dbms/
+              - listitem [ref=e347]:
+                - link "Attribute Closure" [ref=e348] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/functional-dependency-and-attribute-closure/
+              - listitem [ref=e349]:
+                - link "Equivalence of Functional Dependencies" [ref=e350] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/equivalence-of-functional-dependencies-sets/
+              - listitem [ref=e351]:
+                - link "Canonical Cover" [ref=e352] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/canonical-cover-of-functional-dependencies-in-dbms/
+              - listitem [ref=e353]:
+                - link "Anomalies in Relational Model" [ref=e354] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/anomalies-in-relational-model/
+              - listitem [ref=e355]:
+                - link "Mapping from ER Model to Relational Model" [ref=e356] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/mapping-from-er-model-to-relational-model/
+              - listitem [ref=e357]:
+                - link "Strategies for Schema design" [ref=e358] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/strategies-for-schema-design-in-dbms/
+              - listitem [ref=e359]:
+                - link "Schema Integration" [ref=e360] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/schema-integration-in-dbms/
+              - listitem [ref=e361]:
+                - text: "Quiz:"
+                - link "ER and Relational Model" [ref=e362] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/er-and-relational-models-gq/
+            - heading "Normalization" [level=2] [ref=e363]
+            - paragraph [ref=e364]: Important process in database design that helps improve the database's efficiency, consistency, and accuracy.
+            - list [ref=e365]:
+              - listitem [ref=e366]:
+                - link "Introduction" [ref=e367] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-of-database-normalization/
+              - listitem [ref=e368]:
+                - link "Normal Forms" [ref=e369] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/normal-forms-in-dbms/
+              - listitem [ref=e370]:
+                - link "The Problem of redundancy in Database" [ref=e371] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/the-problem-of-redundancy-in-database/
+              - listitem [ref=e372]:
+                - link "Dependency Preserving Decomposition" [ref=e373] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-base-dependency-preserving-decomposition/
+              - listitem [ref=e374]:
+                - link "Lossless Join Decomposition" [ref=e375] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/lossless-decomposition-in-dbms/
+              - listitem [ref=e376]:
+                - link "How to find the Highest Normal Form of a Relation" [ref=e377] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/how-to-find-the-highest-normal-form-of-a-relation/
+              - listitem [ref=e378]:
+                - link "Domain Key normal form" [ref=e379] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/domain-key-normal-form-in-dbms/
+              - listitem [ref=e380]:
+                - link "Denormalization in Databases" [ref=e381] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/denormalization-in-databases/
+              - listitem [ref=e382]:
+                - link "Data Replication" [ref=e383] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-replication-in-dbms/
+              - listitem [ref=e384]:
+                - text: "Quiz:"
+                - link "Normal Forms" [ref=e385] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/database-design-normal-forms-gq/
+            - heading "Relational Algebra and Calculus" [level=2] [ref=e386]
+            - paragraph [ref=e387]: Formal query languages used in DBMS to retrieve and manipulate data from relational databases.
+            - list [ref=e388]:
+              - listitem [ref=e389]:
+                - link "Introduction" [ref=e390] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-of-relational-algebra-in-dbms/
+              - listitem [ref=e391]:
+                - link "Basic Operators" [ref=e392] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/basic-operators-in-relational-algebra-2/
+              - listitem [ref=e393]:
+                - link "Extended Operators" [ref=e394] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/extended-operators-in-relational-algebra/
+              - listitem [ref=e395]:
+                - link "Inner Join vs Outer Join" [ref=e396] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/inner-join-vs-outer-join/
+              - listitem [ref=e397]:
+                - link "Join operation Vs nested query" [ref=e398] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/interview-experiences/join-operation-vs-nested-query-in-dbms/
+              - listitem [ref=e399]:
+                - link "Tuple Relational Calculus" [ref=e400] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/tuple-relational-calculus-trc-in-dbms/
+              - listitem [ref=e401]:
+                - link "Row oriented vs. column oriented data stores" [ref=e402] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/difference-between-row-oriented-and-column-oriented-data-stores-in-dbms/
+            - heading "Transactions and Concurrency Control" [level=2] [ref=e403]
+            - paragraph [ref=e404]: Ensure reliable execution of database operations and manages simultaneous access without conflicts.
+            - list [ref=e405]:
+              - listitem [ref=e406]:
+                - link "Introduction" [ref=e407] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/concurrency-control-in-dbms/
+              - listitem [ref=e408]:
+                - link "ACID Properties" [ref=e409] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/acid-properties-in-dbms/
+              - listitem [ref=e410]:
+                - link "Lock Based Protocol" [ref=e411] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/lock-based-concurrency-control-protocol-in-dbms/
+              - listitem [ref=e412]:
+                - link "Graph Based Protocol" [ref=e413] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/graph-based-concurrency-control-protocol-in-dbms/
+              - listitem [ref=e414]:
+                - link "Multiple Granularity Locking" [ref=e415] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/multiple-granularity-locking-in-dbms/
+              - listitem [ref=e416]:
+                - link "Timestamp Ordering Protocols" [ref=e417] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/timestamp-based-concurrency-control/
+              - listitem [ref=e418]:
+                - link "Thomas Write Rule" [ref=e419] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/thomas-write-rule-in-dbms/
+              - listitem [ref=e420]:
+                - link "Timestamp and Deadlock Prevention Schemes" [ref=e421] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-to-timestamp-and-deadlock-prevention-schemes-in-dbms/
+              - listitem [ref=e422]:
+                - link "Log based recovery" [ref=e423] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/log-based-recovery-in-dbms/
+              - listitem [ref=e424]:
+                - link "Types of OLAP Systems" [ref=e425] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/types-of-olap-systems-in-dbms/
+              - listitem [ref=e426]:
+                - text: "Quiz:"
+                - link "Transactions and concurrency control" [ref=e427] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/transactions-and-concurrency-control-gq/
+            - heading "File Organization, Indexing, B and B+ Trees" [level=2] [ref=e428]
+            - paragraph [ref=e429]: Method of storing data records in a file so they can be accessed efficiently. It determines how data is arranged, stored, and retrieved from physical storage.
+            - list [ref=e430]:
+              - listitem [ref=e431]:
+                - link "File Organization" [ref=e432] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/file-organization-in-dbms-set-1/
+              - listitem [ref=e433]:
+                - link "Indexing in Databases" [ref=e434] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/
+              - listitem [ref=e435]:
+                - link "SQL queries on clustered and non-clustered Indexes" [ref=e436] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/sql/sql-queries-on-clustered-and-non-clustered-indexes/
+              - listitem [ref=e437]:
+                - link "B-Tree" [ref=e438] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dsa/introduction-of-b-tree-2/
+              - listitem [ref=e439]:
+                - link "B+ Tree" [ref=e440] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/introduction-of-b-tree/
+              - listitem [ref=e441]:
+                - link "Bitmap Indexing" [ref=e442] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/bitmap-indexing-in-dbms/
+              - listitem [ref=e443]:
+                - link "Inverted Index" [ref=e444] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/inverted-index/
+              - listitem [ref=e445]:
+                - link "Practice questions on B and B+ Trees" [ref=e446] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/practice-questions-b-b-trees/
+              - listitem [ref=e447]:
+                - text: "Quiz:"
+                - link "Indexing, B and B+ Trees" [ref=e448] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/file-structures-sequential-files-indexing-b-and-b-trees-gq/
+                - text: ","
+                - link "File structures" [ref=e449] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/file-structures-sequential-files-indexing-b-and-b-trees-gq/
+            - heading "Advanced Topics" [level=2] [ref=e450]
+            - paragraph [ref=e451]: Concepts focus on improving performance, scalability, security, and data retrieval across modern systems.
+            - list [ref=e452]:
+              - listitem [ref=e453]:
+                - link "RAID" [ref=e454] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/raid-redundant-arrays-of-independent-disks/
+              - listitem [ref=e455]:
+                - link "Distributed Database System" [ref=e456] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/distributed-database-system/
+              - listitem [ref=e457]:
+                - link "Query Optimization" [ref=e458] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/query-optimization-in-relational-algebra/
+              - listitem [ref=e459]:
+                - link "Difference between RDBMS and HBase" [ref=e460] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/difference-between-rdbms-and-hbase/
+              - listitem [ref=e461]:
+                - link "Challenges of database security" [ref=e462] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/challenges-of-database-security-in-dbms/
+              - listitem [ref=e463]:
+                - link "Data Management issues in Mobile database" [ref=e464] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-management-issues-in-mobile-database/
+              - listitem [ref=e465]:
+                - link "Future Works in Geographic Information System" [ref=e466] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/future-works-in-geographic-information-system/
+              - listitem [ref=e467]:
+                - link "Web Information Retrieval | Vector Space Model" [ref=e468] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/web-information-retrieval-vector-space-model/
+            - heading "Data Warehouse and Data Mining" [level=2] [ref=e469]
+            - paragraph [ref=e470]: Store large volumes of historical data and discover useful patterns from it.
+            - list [ref=e471]:
+              - listitem [ref=e472]:
+                - link "Data Warehousing" [ref=e473] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/big-data/data-warehousing/
+              - listitem [ref=e474]:
+                - link "Data Warehouse Architecture" [ref=e475] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-warehouse-design-approaches/
+              - listitem [ref=e476]:
+                - link "Data Mining" [ref=e477] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-mining-process/
+              - listitem [ref=e478]:
+                - link "Dimensional Data Modeling" [ref=e479] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/digital-logic/dimensional-data-modeling/
+              - listitem [ref=e480]:
+                - link "Data Marts" [ref=e481] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-marts-storage-component-of-hdfs/
+              - listitem [ref=e482]:
+                - link "Apache HBase" [ref=e483] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/apache-hbase/
+              - listitem [ref=e484]:
+                - link "Apache Hive" [ref=e485] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/devops/apache-hive/
+              - listitem [ref=e486]:
+                - link "Architecture and Working of Hive" [ref=e487] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/devops/architecture-and-working-of-hive/
+            - heading "SQL Tutorial & Interview Questions" [level=2] [ref=e488]
+            - paragraph [ref=e489]: SQL is the standard language used to store, retrieve, and manipulate data in relational databases.
+            - list [ref=e490]:
+              - listitem [ref=e491]:
+                - link "SQL Tutorial" [ref=e492] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/sql/sql-tutorial/
+              - listitem [ref=e493]:
+                - link "Quiz on SQL" [ref=e494] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/quizzes/sql-gq/
+              - listitem [ref=e495]:
+                - link "SQL Interview Questions" [ref=e496] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/sql/sql-interview-questions/
+              - listitem [ref=e497]:
+                - link "PostgreSQL Interview Questions" [ref=e498] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/postgresql/postgresql-interview-questions/
+              - listitem [ref=e499]:
+                - link "PL/SQL Interview Questions" [ref=e500] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/sql/pl-sql-interview-questions/
+              - listitem [ref=e501]:
+                - link "DBMS interview questions" [ref=e502] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/commonly-asked-dbms-interview-questions/
+            - heading "Miscellaneous Topics" [level=2] [ref=e503]
+            - paragraph [ref=e504]: Help build a deeper understanding of how databases interact with users, applications, and internal structures.
+            - list [ref=e505]:
+              - listitem [ref=e506]:
+                - link "DBMS Interfaces" [ref=e507] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/interfaces-in-dbms/
+              - listitem [ref=e508]:
+                - link "Categories of DBMS Users" [ref=e509] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/categories-of-end-users-in-dbms/
+              - listitem [ref=e510]:
+                - link "Data Abstraction and Data Independence" [ref=e511] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/data-abstraction-and-data-independence/
+              - listitem [ref=e512]:
+                - link "Database Objects" [ref=e513] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/database-objects-in-dbms/
+              - listitem [ref=e514]:
+                - link "Impedance Mismatch" [ref=e515] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/impedance-mismatch-in-dbms/
+            - heading "DBMS practices questions" [level=2] [ref=e516]
+            - blockquote [ref=e517]:
+              - list [ref=e518]:
+                - listitem [ref=e519]:
+                  - link "Database Management Systems | Set 1" [ref=e520] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-system-gate-questions/
+                - listitem [ref=e521]:
+                  - link "Database Management Systems | Set 2" [ref=e522] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-system-set-2/
+                - listitem [ref=e523]:
+                  - link "Database Management Systems | Set 3" [ref=e524] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-system-set-3/
+                - listitem [ref=e525]:
+                  - link "Database Management Systems | Set 4" [ref=e526] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-4/
+                - listitem [ref=e527]:
+                  - link "Database Management Systems | Set 5" [ref=e528] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-5/
+                - listitem [ref=e529]:
+                  - link "Database Management Systems | Set 6" [ref=e530] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-6/
+                - listitem [ref=e531]:
+                  - link "Database Management Systems | Set 7" [ref=e532] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-7/
+                - listitem [ref=e533]:
+                  - link "Database Management Systems | Set 8" [ref=e534] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-8/
+                - listitem [ref=e535]:
+                  - link "Database Management Systems | Set 9" [ref=e536] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-9/
+                - listitem [ref=e537]:
+                  - link "Database Management Systems | Set 10" [ref=e538] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-10/
+                - listitem [ref=e539]:
+                  - link "Database Management Systems | Set 11" [ref=e540] [cursor=pointer]:
+                    - /url: https://www.geeksforgeeks.org/dbms/database-management-systems-set-11/
+            - heading "Quick Links:" [level=2] [ref=e541]
+            - list [ref=e542]:
+              - listitem [ref=e543]:
+                - link "Last Minutes Notes(LMNs) on DBMS" [ref=e544] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/
+              - listitem [ref=e545]:
+                - link "Quizzes on DBMS" [ref=e546] [cursor=pointer]:
+                  - /url: https://www.geeksforgeeks.org/interview-experiences/quiz-corner-gq/#DBMS%20Mock%20Tests
+        - generic [ref=e548]:
+          - iframe [ref=e549]:
+            
+          - generic [ref=e550]:
+            - generic [ref=e551]: Introduction of DBMS
+            - link "Visit Course course link icon" [ref=e552] [cursor=pointer]:
+              - /url: https://gfgcdn.com/tu/U4D/
+              - generic [ref=e553]: Visit Course
+              - img "course link icon" [ref=e554]
+        - generic [ref=e555]:
+          - generic [ref=e558] [cursor=pointer]: Comment
+          - generic [ref=e561]:
+            - generic [ref=e564]:
+              - link "K" [ref=e566] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/user/kartik/
+                - paragraph [ref=e568]: K
+              - link "author profile" [ref=e570] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/user/kartik/
+                - text: kartik
+            - button "like article" [ref=e573] [cursor=pointer]:
+              - figure [ref=e575]: "216"
+        - generic [ref=e581]:
+          - generic [ref=e582]: "Article Tags:"
+          - link "DBMS" [ref=e584] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/category/computer-subject/dbms/
+          - link "GATE CS" [ref=e586] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/category/gate-cs/
+          - link "dbms" [ref=e588] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/tag/dbms/
+      - generic [ref=e590]:
+        - complementary [ref=e591]
+        - complementary
+        - generic [ref=e596]:
+          - generic [ref=e599]:
+            - generic [ref=e601]: Upcoming Courses
+            - generic [ref=e602]:
+              - generic [ref=e603] [cursor=pointer]:
+                - link "GATE CSIT 2027 ( Live + Placement ) Batch A Starting from - January 26, 2026 • LIVE" [ref=e604]:
+                  - /url: https://www.geeksforgeeks.org/courses/gate-2027-csit-live-placement-batch-a
+                  - generic "GATE CSIT 2027 ( Live + Placement ) Batch A" [ref=e605]:
+                    - generic [ref=e606]:
+                      - paragraph [ref=e607]: GATE CSIT 2027 ( Live + Placement ) Batch A
+                      - generic [ref=e608]:
+                        - paragraph [ref=e609]: Starting from - January 26, 2026
+                        - paragraph [ref=e610]: • LIVE
+                - generic [ref=e613]: "4.6"
+              - separator [ref=e614]
+              - generic [ref=e615] [cursor=pointer]:
+                - link "GATE DA 2027 ( Live + Placement ) Batch A Starting from - January 26, 2026 • LIVE" [ref=e616]:
+                  - /url: https://www.geeksforgeeks.org/courses/gate-2027-da-live-placement-batch-a
+                  - generic "GATE DA 2027 ( Live + Placement ) Batch A" [ref=e617]:
+                    - generic [ref=e618]:
+                      - paragraph [ref=e619]: GATE DA 2027 ( Live + Placement ) Batch A
+                      - generic [ref=e620]:
+                        - paragraph [ref=e621]: Starting from - January 26, 2026
+                        - paragraph [ref=e622]: • LIVE
+                - generic [ref=e625]: "4.6"
+              - separator [ref=e626]
+              - generic [ref=e627] [cursor=pointer]:
+                - link "GATE CSIT + DA Combo 2027 ( Live + Placement ) Batch A Starting from - January 26, 2026 • LIVE" [ref=e628]:
+                  - /url: https://www.geeksforgeeks.org/courses/gate-csit-da-2027-live-placement-batch-A
+                  - generic "GATE CSIT + DA Combo 2027 ( Live + Placement ) Batch A" [ref=e629]:
+                    - generic [ref=e630]:
+                      - paragraph [ref=e631]: GATE CSIT + DA Combo 2027 ( Live + Placement ) Batch A
+                      - generic [ref=e632]:
+                        - paragraph [ref=e633]: Starting from - January 26, 2026
+                        - paragraph [ref=e634]: • LIVE
+                - generic [ref=e637]: "4.6"
+            - link "View All →" [ref=e639] [cursor=pointer]:
+              - /url: /courses
+              - text: View All
+              - generic [ref=e640]: →
+          - generic [ref=e643]:
+            - generic [ref=e645]:
+              - button "Fresher Jobs" [ref=e646] [cursor=pointer]
+              - button "Experienced Jobs" [ref=e647] [cursor=pointer]
+            - generic [ref=e648]:
+              - link "QA / Testing Intern (Automation) | Nirwana AI QA / Testing Intern (Automation) Nirwana AI Internship • Onsite - Noida (Uttar Pradesh) Apply by Sat Apr 18 2026" [ref=e649] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/jobs/nirwana-ai-testing-intern
+                - generic "QA / Testing Intern (Automation)" [ref=e650]:
+                  - img "QA / Testing Intern (Automation) | Nirwana AI" [ref=e653]
+                  - generic [ref=e654]:
+                    - paragraph [ref=e655]: QA / Testing Intern (Automation)
+                    - paragraph [ref=e656]: Nirwana AI
+                    - generic [ref=e657]:
+                      - paragraph [ref=e658]: Internship • Onsite - Noida (Uttar Pradesh)
+                      - paragraph [ref=e659]: Apply by Sat Apr 18 2026
+              - separator [ref=e660]
+              - link "QA Tester | EnsueSoft Private Limited QA Tester EnsueSoft Private Limited Fresher • Onsite - Mohali (Punjab) Apply by Sat Apr 18 2026" [ref=e661] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/jobs/ensuesoft-private-limited-qa-tester
+                - generic "QA Tester" [ref=e662]:
+                  - img "QA Tester | EnsueSoft Private Limited" [ref=e665]
+                  - generic [ref=e666]:
+                    - paragraph [ref=e667]: QA Tester
+                    - paragraph [ref=e668]: EnsueSoft Private Limited
+                    - generic [ref=e669]:
+                      - paragraph [ref=e670]: Fresher • Onsite - Mohali (Punjab)
+                      - paragraph [ref=e671]: Apply by Sat Apr 18 2026
+              - separator [ref=e672]
+              - link ".NET Developer | EnsueSoft Private Limited .NET Developer EnsueSoft Private Limited 0.5 - 3 Years • Onsite - Mohali (Punjab) Apply by Sat Apr 18 2026" [ref=e673] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/jobs/ensuesoft-private-limited-dot-net-developer-5220
+                - generic ".NET Developer" [ref=e674]:
+                  - img ".NET Developer | EnsueSoft Private Limited" [ref=e677]
+                  - generic [ref=e678]:
+                    - paragraph [ref=e679]: .NET Developer
+                    - paragraph [ref=e680]: EnsueSoft Private Limited
+                    - generic [ref=e681]:
+                      - paragraph [ref=e682]: 0.5 - 3 Years • Onsite - Mohali (Punjab)
+                      - paragraph [ref=e683]: Apply by Sat Apr 18 2026
+            - link "View All →" [ref=e685] [cursor=pointer]:
+              - /url: /jobs?tab_type=featured
+              - text: View All
+              - generic [ref=e686]: →
+          - complementary
+          - complementary
+    - region "Notifications Alt+T"
+    - contentinfo [ref=e688]:
+      - generic [ref=e689]:
+        - generic [ref=e690]:
+          - link "GeeksforGeeks" [ref=e691] [cursor=pointer]:
+            - /url: https://www.geeksforgeeks.org/
+            - img "GeeksforGeeks" [ref=e692]
+          - generic [ref=e693]:
+            - generic [ref=e694]:
+              - img "location" [ref=e695]
+              - generic [ref=e696]: "Corporate & Communications Address:"
+            - generic [ref=e697]: A-143, 7th Floor, Sovereign Corporate Tower, Sector- 136, Noida, Uttar Pradesh (201305)
+          - generic [ref=e698]:
+            - generic [ref=e699]:
+              - img "location" [ref=e700]
+              - generic [ref=e701]: "Registered Address:"
+            - generic [ref=e702]: K 061, Tower K, Gulshan Vivante Apartment, Sector 137, Noida, Gautam Buddh Nagar, Uttar Pradesh, 201305
+          - generic [ref=e703]:
+            - generic [ref=e704]:
+              - link "GeeksforGeeks Linkedin" [ref=e705] [cursor=pointer]:
+                - /url: https://in.linkedin.com/company/geeksforgeeks
+              - link "GeeksforGeeks Instagram" [ref=e707] [cursor=pointer]:
+                - /url: https://www.instagram.com/geeks_for_geeks/
+              - link "GeeksforGeeks Twitter" [ref=e709] [cursor=pointer]:
+                - /url: https://twitter.com/geeksforgeeks
+              - link "GeeksforGeeks Facebook" [ref=e711] [cursor=pointer]:
+                - /url: https://www.facebook.com/geeksforgeeks.org/
+              - link "GeeksforGeeks Youtube" [ref=e713] [cursor=pointer]:
+                - /url: https://www.youtube.com/geeksforgeeksvideos
+            - generic [ref=e715]:
+              - link "GFG App on Play Store" [ref=e716] [cursor=pointer]:
+                - /url: https://geeksforgeeksapp.page.link/gfg-app
+                - img "GFG App on Play Store" [ref=e717]
+              - link "GFG App on App Store" [ref=e718] [cursor=pointer]:
+                - /url: https://geeksforgeeksapp.page.link/gfg-app
+                - img "GFG App on App Store" [ref=e719]
+        - generic [ref=e720]:
+          - list [ref=e721]:
+            - listitem [ref=e722]: Company
+            - listitem [ref=e723]:
+              - link "About Us" [ref=e724] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/about/
+            - listitem [ref=e725]:
+              - link "Legal" [ref=e726] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/legal/
+            - listitem [ref=e727]:
+              - link "Privacy Policy" [ref=e728] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/legal/privacy-policy/
+            - listitem [ref=e729]:
+              - link "Careers" [ref=e730] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/jobs?search=geeksforgeeks&tab_type=featured
+            - listitem [ref=e731]:
+              - link "Contact Us" [ref=e732] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/about/contact-us/
+            - listitem [ref=e733]:
+              - link "Corporate Solution" [ref=e734] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gfg-corporate-solution/
+            - listitem [ref=e735]:
+              - link "Campus Training Program" [ref=e736] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/campus-training-program/
+          - list [ref=e737]:
+            - listitem [ref=e738]: Explore
+            - listitem [ref=e739]:
+              - link "POTD" [ref=e740] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/problem-of-the-day
+            - listitem [ref=e741]:
+              - link "Practice Problems" [ref=e742] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/explore?page=1&sortBy=submissions
+            - listitem [ref=e743]:
+              - link "Connect" [ref=e744] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/connect/home
+            - listitem [ref=e745]:
+              - link "Blogs" [ref=e746] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/category/blogs/?type=recent
+            - listitem [ref=e747]:
+              - link "Upskill Courses" [ref=e748] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses
+          - list [ref=e749]:
+            - listitem [ref=e750]: Tutorials
+            - listitem [ref=e751]:
+              - link "Programming Languages" [ref=e752] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/computer-science-fundamentals/programming-language-tutorials/
+            - listitem [ref=e753]:
+              - link "DSA" [ref=e754] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/
+            - listitem [ref=e755]:
+              - link "Web Technology" [ref=e756] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/web-tech/web-technology/
+            - listitem [ref=e757]:
+              - link "AI, ML & Data Science" [ref=e758] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/
+            - listitem [ref=e759]:
+              - link "DevOps" [ref=e760] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/devops/devops-tutorial/
+            - listitem [ref=e761]:
+              - link "CS Core Subjects" [ref=e762] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gate/gate-exam-tutorial/
+            - listitem [ref=e763]:
+              - link "GATE" [ref=e764] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gate/gate-exam-tutorial/
+            - listitem [ref=e765]:
+              - link "School Subjects" [ref=e766] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/gfg-academy/geeksforgeeks-school/
+            - listitem [ref=e767]:
+              - link "Software and Tools" [ref=e768] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/websites-apps/software-and-tools-a-to-z-list/
+          - list [ref=e769]:
+            - listitem [ref=e770]: Courses
+            - listitem [ref=e771]:
+              - link "ML and Data Science" [ref=e772] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/machine-learning-data-science
+            - listitem [ref=e773]:
+              - link "DSA and Placements" [ref=e774] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/dsa-placements
+            - listitem [ref=e775]:
+              - link "Web Development" [ref=e776] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/development-testing
+            - listitem [ref=e777]:
+              - link "Data Science" [ref=e778] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/machine-learning-data-science
+            - listitem [ref=e779]:
+              - link "Programming Languages" [ref=e780] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/programming-languages
+            - listitem [ref=e781]:
+              - link "DevOps & Cloud" [ref=e782] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/cloud-devops
+            - listitem [ref=e783]:
+              - link "GATE" [ref=e784] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/gate
+            - listitem [ref=e785]:
+              - link "Trending Technologies" [ref=e786] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/category/trending-technologies/
+          - list [ref=e787]:
+            - listitem [ref=e788]: Offline Centers
+            - listitem [ref=e789]:
+              - link "Noida" [ref=e790] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=noida
+            - listitem [ref=e791]:
+              - link "Bengaluru" [ref=e792] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=bengaluru
+            - listitem [ref=e793]:
+              - link "Hyderabad" [ref=e794] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?city=hyderabad
+            - listitem [ref=e795]:
+              - link "Kolkata" [ref=e796] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/offline-courses?selectedOfflineCity=Kolkata
+          - list [ref=e797]:
+            - listitem [ref=e798]: Preparation Corner
+            - listitem [ref=e799]:
+              - link "Interview Corner" [ref=e800] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/interview-prep/interview-corner/
+            - listitem [ref=e801]:
+              - link "Aptitude" [ref=e802] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/aptitude/aptitude-questions-and-answers/
+            - listitem [ref=e803]:
+              - link "Puzzles" [ref=e804] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/aptitude/puzzles/
+            - listitem [ref=e805]:
+              - link "GfG 160" [ref=e806] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/courses/gfg-160-series
+            - listitem [ref=e807]:
+              - link "System Design" [ref=e808] [cursor=pointer]:
+                - /url: https://www.geeksforgeeks.org/system-design/system-design-tutorial/
+      - generic [ref=e810]:
+        - link "@GeeksforGeeks, Sanchhaya Education Private Limited" [ref=e811] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/
+        - text: ","
+        - link "All rights reserved" [ref=e812] [cursor=pointer]:
+          - /url: https://www.geeksforgeeks.org/copyright-information/
+  - alert [ref=e813]
